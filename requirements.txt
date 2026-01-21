@@ -1,0 +1,30 @@
+# PyTorch CPU wheels
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.9.1
+torchvision==0.24.1
+torchaudio==2.9.1
+
+# ===== Web API =====
+Flask==3.1.2
+flask-cors==6.0.2
+
+# ===== NLP / Transformers =====
+transformers==4.55.2
+sentencepiece==0.2.1
+accelerate==0.27.0
+safetensors==0.6.2
+huggingface-hub==0.36.0
+tokenizers==0.21.4
+
+# ===== Common utilities =====
+numpy==2.2.6
+regex==2025.7.34
+tqdm==4.67.1
+protobuf==6.31.1
+
+# ===== Production server (Linux/Docker) =====
+gunicorn==23.0.0
+
+# If you run on Windows without Docker, you can use this instead of gunicorn:
+# waitress==3.0.2

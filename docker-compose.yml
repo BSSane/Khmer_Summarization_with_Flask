@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  khmer-summarizer:
+    build: .
+    ports:
+      - "5000:5000"
+    # Optional: mount for development (so you can change code without rebuilding)
+    volumes:
+      - ./backend:/app/backend
+      - ./frontend:/app/frontend
+      - ./models:/app/models
+    # Keep container running even if there's an error
+    stdin_open: true
+    tty: true
